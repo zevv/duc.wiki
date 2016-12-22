@@ -1,5 +1,5 @@
 
-#My list of nice-to-haves-will-maybe-one-day-try-to-implement#
+# My list of nice-to-haves and things-I-will-maybe-one-day-try-to-implement #
 
 There's a number of ideas for future Duc development that end up in old issue tickets and are slowly forgotten. I put them up here as a reminder to myself, and hopefully as a list for prospect contributors.
 
